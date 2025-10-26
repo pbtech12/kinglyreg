@@ -21,6 +21,14 @@
       "@/*": ["./*"]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": [
+  "next-env.d.ts",
+  "**/*.ts",
+  "**/*.tsx",
+  ".next/types/**/*.ts",
+  "types/**/*.d.ts",   // <- add this line
+  "app/**/*"           // <- optional, ensures app folder TS files included
+],
+
   "exclude": ["node_modules"]
 }
